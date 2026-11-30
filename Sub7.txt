@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://273e9057-8167-4d17-8de3-d44c82037cda@188.114.98.0:2083?path=/&security=tls&encryption=none&insecure=0&host=old-sky-2b90.seyowkclient.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=old-sky-2b90.seyowkclient.workers.dev#@Tarkshodeh 🇺🇲
 vless://274a6abb-caab-4d0b-b199-35c47a4e72be@ir.maralfood1i.ir:443?mode=auto&path=/AX-Core&security=reality&encryption=mlkem768x25519plus.native.0rtt.paU5w1PzfFmav2LECwYgR_5M7Rj8-brDjkG_IjOkdUA&pbk=s2vQU57_HBo5KZ2oQdjYTrYb4Y4Mm6sq_cV8psFX7UU&fp=chrome&type=xhttp&sni=addons.mozilla.org&sid=070d902aa9c5b4ed#@sora1co
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷
 vless://27f26dee-9cf1-4cca-93f8-9ac23d311408@147.45.47.101:8443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=apple.com&sid=6ba85179e30d4fc2#@confing_v2rayy کانفینگ بیشتر در چنل 👈
@@ -503,3 +502,4 @@ vless://456b3e5b-0062-40bd-9530-8ae6e6ffa2d1@multipanel-production-c545.up.railw
 vless://45da91b7-14f7-46e0-a4a2-a66c1dbd7543@areal2.greewebservices.ir:3435?encryption=none&security=reality&sni=play.googleapis.com&fp=chrome&pbk=MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o&sid=e3085d4fc679ba12&spx=/HesarWeb&type=tcp&headerType=none#Channel : @AZARBAYJAB1
 vless://4612258c-15e8-4459-a3b6-8b6571699c5f@46.22.216.31:443?security=reality&encryption=none&pbk=NiCJO84l7l--GJ10ggvb6HcOS8qLR30pWTphwvWozhg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mail.protech-plus.ee#🇪🇪139885 | ⚡️Telegram = t.me/SOSkeyNET
 vless://463dfa4d-c0b7-4d77-afb0-2db9dfe55106@node-production-3964e08e.up.railway.app:443?path=/ws/7f3c9a2e5b8d41c6&security=tls&alpn=h2&encryption=mlkem768x25519plus.native.0rtt.zKNRkGgS4hFBmXgY9DwKjBhsn50FrcDTolBxIYmHNic&insecure=0&host=node-production-3964e08e.up.railway.app&fp=chrome&type=ws&allowInsecure=0&sni=node-production-3964e08e.up.railway.app#@UnboundWave
+vless://46cd9dee-dcb2-6c5f-d892-8b033a4db269@multipanel-production-c545.up.railway.app:443?encryption=none&security=tls&sni=multipanel-production-c545.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&path=/ws/46cd9dee-dcb2-6c5f-d892-8b033a4db269&host=multipanel-production-c545.up.railway.app#کانال@FaultPass

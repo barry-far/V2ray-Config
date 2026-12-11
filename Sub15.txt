@@ -3,6 +3,10 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://da6ece67-aff5-4f94-94f3-08e87ca8cd51@199.232.78.159:443?path=/&security=tls&encryption=none&insecure=0&host=7wwwspeedtestnet.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#@hopev2ray
+vless://daa76981-27fb-4943-8311-c46391ff0847@81.12.91.190:443?security=reality&encryption=none&pbk=U6FRH-QtDwZPWgVlOnm3TTcknf2uZMB4j4IZJoi8ezM&headerType=none&fp=chrome&type=tcp&sni=git-scm.com&sid=e081d94bd1f9bd56#@KAFING_2
+vless://dabb9a19-03ab-4cdf-8963-d3c45eb0f80d@83.168.111.58:443?security=reality&encryption=none&pbk=4h74KXbkBMYOhJkZabJNsf85cI91ytap_gkl56mzjTU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=soulful.host#@Tarkshodeh 🇧🇿
+vless://dabb9a19-03ab-4cdf-8963-d3c45eb0f80d@83.168.111.58:443?security=reality&encryption=none&pbk=4h74KXbkBMYOhJkZabJNsf85cI91ytap_gkl56mzjTU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=soulful.host#@Tarkshodeh 🌙
 vless://dac0bd30-008f-42c9-b377-bfc0dcfa6f0b@212.46.33.90:443?security=reality&encryption=none&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=slowkd.sadiepinki.com&sid=9c2378562188c3cb#@hopev2ray🤍
 vless://dacb912c-39ef-4fe0-d720-fadaa53111c0@3.72.6.34:443?security=none&encryption=none&headerType=none&type=tcp#@KAFING_2
 vless://daee66b7-3f5e-46d7-83c1-4d93a5fb33c3@k2.cloud--vpn.site:443?path=/&security=tls&alpn=h2&encryption=none&insecure=0&host=c12.com&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@leviconfigs🪐-9
@@ -499,7 +503,3 @@ vless://ef0a652d-5928-4310-8a70-ab9342ac959e@am255.amin5646.ir:2082?type=xhttp&e
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.17.149.242:2053?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.168.19:2096?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
 vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@104.19.57.221:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
-vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@172.64.229.177:2083?&security=tls&fp=chrome&sni=1-5l3.pages.dev&type=ws&headerType=none&host=1-5l3.pages.dev&path=/#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
-vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&security=reality&sid=06160f2c28b98314&sni=nl11.haar.lol&type=tcp#🪔92@oneclickvpnkeys
-vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?security=reality&encryption=none&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl11.haar.lol&sid=06160f2c28b98314#@VPsave
-vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?security=reality&encryption=none&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl11.haar.lol&sid=06160f2c28b98314#Channel : @Daily_Configs

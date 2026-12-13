@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#@v2ray313 کانالمون 🎲
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#@filembad
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
 vless://9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10@xray-vless.apps.opsily.com:443?encryption=none&host=xray-vless.apps.opsily.com&path=/vless&security=tls&sni=xray-vless.apps.opsily.com&type=ws#🧊62@oneclickvpnkrys
@@ -503,3 +502,4 @@ vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.c
 vless://ae9bcc43-5fd8-4891-b06e-1c93e2747ed9@45.74.178.41:719?security=none&type=ws&host=play.google.com&path=/api/v2/xtrnwqjbkr?ed=2560&encryption=none#@v2rayng3
 vless://aeb7da2f-1eed-4bfa-8185-8788ca1c89cb@199.232.78.159:443?path=/&security=tls&encryption=none&insecure=0&host=lsjaoijji.global.ssl.fastly.neT&type=ws&allowInsecure=0&sni=ssl.fastly.com#@daredevill_404
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@de1.happy-cozy.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usw.org&fp=chrome&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&sid=3c49&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://aeb891b8-defc-4148-5355-b078eefc9a58@de1.happy-cozy.com:443?security=reality&encryption=none&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#@FarazV2ray

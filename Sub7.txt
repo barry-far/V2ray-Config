@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://27302727-9dfa-4975-990e-88c7a63747cd@188.114.97.6:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=tc.amoovictor.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=tc.amoovictor.cc.cd#TEL;Father_vpn
 vless://273e9057-8167-4d17-8de3-d44c82037cda@188.114.98.0:2083?path=/&security=tls&encryption=none&insecure=0&host=old-sky-2b90.seyowkclient.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=old-sky-2b90.seyowkclient.workers.dev#@Tarkshodeh 🇺🇲
 vless://274a6abb-caab-4d0b-b199-35c47a4e72be@ir.maralfood1i.ir:443?mode=auto&path=/AX-Core&security=reality&encryption=mlkem768x25519plus.native.0rtt.paU5w1PzfFmav2LECwYgR_5M7Rj8-brDjkG_IjOkdUA&pbk=s2vQU57_HBo5KZ2oQdjYTrYb4Y4Mm6sq_cV8psFX7UU&fp=chrome&type=xhttp&sni=addons.mozilla.org&sid=070d902aa9c5b4ed#@sora1co
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷
@@ -503,3 +502,4 @@ vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/a
 vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41#@meliproxyy
 vless://3eaa7bb5-32b9-4974-9d0d-5741a00afb09@109.70.74.81:433?security=reality&encryption=none&pbk=OSGjZgIStwWeUHX8K_3u7UrA3L3Pw1WNaMj65hgh-Sg&headerType=none&fp=chrome&spx=/847013a6450a458&type=tcp&sni=www.speedtest.net&sid=64d966b7939a#⚡️ @cnetvpn 🇩🇪
 vless://3eb7419d-ce9f-000b-86c0-101332a6a2ee@169.40.34.13:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=chrome&sni=key-master-saver.com&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9#[177204]
+vless://3f25b15b-1777-4c08-9ade-60336ac92a82@84.32.209.103:443?encryption=none&type=grpc&mode=gun&serviceName=grpc&security=tls&fp=chrome&sni=edge-lt.lindenpixel.com#⚡️ @Nap_v2ray 🇱🇹

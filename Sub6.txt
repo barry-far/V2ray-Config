@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?encryption=none&fp=chrome&host=1fckussrnb.2eudh6nc7l.workers.dev&security=tls&sni=1fckussrnb.2eudh6nc7l.workers.dev&type=ws#🧊9@oneclickvpnkrys
 vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?security=tls&encryption=none&insecure=0&host=1fckussrnb.2eudh6nc7l.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=1fckussrnb.2eudh6nc7l.workers.dev#@ConfigV2RayNG
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443/?type=xhttp&encryption=none&flow=&security=tls&sni=0a6d793d.ferrin.uk&alpn=h2&fp=chrome#تو کانال نتورلد نباشید قطع میشن@networld_vpn
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?alpn=h2&encryption=none&fp=chrome&mode=auto&security=tls&sni=0a6d793d.ferrin.uk&type=xhttp#🧊93@oneclickvpnkrys
@@ -503,3 +502,4 @@ vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?se
 vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@NexGozar | 13
 vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@hopev2ray🤍
 vless://26843758-24de-4f76-b5d0-624038e353c4@195.206.235.72:443?security=reality&type=tcp&packetEncoding=xudp&sni=71b840t.de7.h1clayd.click&fp=chrome&sid=e572b6579ea525d4&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE#[185271]
+vless://27302727-9dfa-4975-990e-88c7a63747cd@188.114.97.6:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=tc.amoovictor.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=tc.amoovictor.cc.cd#TEL;Father_vpn

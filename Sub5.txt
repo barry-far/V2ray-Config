@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@104.21.12.87:443?security=tls&sni=series-v1.samanehha.co&type=ws&path=/43xf5zgeApzDAfhOHq&Host=series-v1.samanehha.co#fastkanfig 9
 trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27110?allowInsecure=1&sni=www.biliimg.com#🇸🇬SG-🚀@VPNine1
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27150?allowInsecure=1&sni=www.biliimg.com#🇸🇬SG-🚀@VPNine1
@@ -503,3 +502,4 @@ vless://099c6e3f-e8d3-41d4-95f2-ef2eafb51cdc@194.26.229.219:4100?encryption=none
 vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@130.49.10.2:8443?mode=gun&security=reality&encryption=none&pbk=4g8R0-Acc1LjppgvUopldH0Wg3JA2tPXvYB96aJnigo&fp=chrome&type=grpc&serviceName=TunService&sni=res.cdn.office.net#@FarazV2ray
 vless://09e7283f-4de0-42df-b651-e94a0f306a2f@music-i.arvinmoradi.click:443?security=reality&encryption=mlkem768x25519plus.native.0rtt.eusAE3u8C2AxYpLzMamiWF4Lf_OENyhYqVDuKyh7SFc&pbk=W-CSKv_Dc8BOjQ2LoM-ze4X4nQXmhVXJnuLxKySqREg&host=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.aparat.com&sid=23b970709b3f0b24#@iranping24
 vless://0a5d6127-0d72-4525-88cf-629a9da02dda@rial-gee3.torshikhoone.ir:443?security=reality&encryption=none&pbk=eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=b1c9c3d3cc3b662b#@v2ray313 کانالمون 🍊
+vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?encryption=none&fp=chrome&host=1fckussrnb.2eudh6nc7l.workers.dev&security=tls&sni=1fckussrnb.2eudh6nc7l.workers.dev&type=ws#🧊9@oneclickvpnkrys

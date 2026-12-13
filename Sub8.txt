@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://3f25b15b-1777-4c08-9ade-60336ac92a82@84.32.209.103:443?encryption=none&type=grpc&mode=gun&serviceName=grpc&security=tls&fp=chrome&sni=edge-lt.lindenpixel.com#⚡️ @Nap_v2ray 🇱🇹
 vless://3f25b15b-1777-4c08-9ade-60336ac92a82@84.32.209.103:443?encryption=none&type=grpc&mode=multi&serviceName=grpc&security=tls&fp=chrome&sni=edge-lt.lindenpixel.com#⚡️ @Nap_v2ray 🇱🇹
 vless://3f3bb5cc-da8b-4551-8b76-ba223f1a5255@18.192.50.101:443?security=none&encryption=none&headerType=none&type=tcp#TEL;Father_vpn
 vless://3f3bb5cc-da8b-4551-8b76-ba223f1a5255@18.192.50.101:443?security=none&encryption=none&host=@ProxyVPN11&headerType=none&type=tcp#TEL;Father_vpn
@@ -503,3 +502,4 @@ vless://51a6ab93-e805-4b8b-89d1-d3ab85a118ce@54.36.102.152:2083?path=/vless-kulo
 vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@login.arakphone.ir:9742?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=525bcd72a73d3776#@Shh_Proxy-New⁸
 vless://51daeb39-bbe3-47e0-98c9-0c2f9d45f9cb@login.arakphone.ir:9742?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y6LqIeUS_8JI6OVC-CMKFPC2bo_bUoiv97mXGQbLGiA&pbk=9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aparat.com&sid=525bcd72a73d3776#@vmesskhodam
 vless://521d384f-450a-49fc-b9cd-d47f58694efd@204.11.2.127:59281?encryption=none&fp=chrome&pbk=4K7x16NGDZo_Aab1KDA-PuwG9kna01BQh0xmChru8X0&security=reality&sid=05cb8bed1b6fd3cc&sni=microsoft.com&spx=/d6fec236fa8bc95&support-x25519mlkem768=true&type=tcp#@ATOVPN
+vless://521d384f-450a-49fc-b9cd-d47f58694efd@204.11.2.127:59281?encryption=none&type=tcp&security=reality&fp=chrome&sni=microsoft.com&pbk=4K7x16NGDZo_Aab1KDA-PuwG9kna01BQh0xmChru8X0&sid=05cb8bed1b6fd3cc&spx=/d6fec236fa8bc95#⚡️ @Nap_v2ray 🇩🇪

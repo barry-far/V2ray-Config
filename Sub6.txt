@@ -3,6 +3,10 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://05caca6c-9e97-4c0f-8edf-7b88a6e572c5@85.17.145.65:12068?path=/&security=none&encryption=none&type=ws#@configprxy
+vless://05caca6c-9e97-4c0f-8edf-7b88a6e572c5@85.17.145.65:12068?path=/&security=none&encryption=none&type=ws#@hopev2ray💛
+vless://05d7a479-a099-40cf-aecf-41aa934767b0@93.152.215.176:8443?path=/api/v1/events&security=tls&encryption=none&insecure=0&host=nl5.hap-plus.ru&fp=chrome&type=ws&allowInsecure=0&sni=nl5.hap-plus.ru#@hopev2ray❣️
+vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=giantbarrel.net&fp=chrome&alpn=h2,http/1.1#@filembad
 vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=giantbarrel.net&fp=chrome&alpn=h2,http/1.1#🔵@chillguy_vpn
 vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?security=reality&encryption=none&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=usher.ttvnw.net&sid=db6c5ea1b87e1f59#@B2Hub
 vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#@mehrosaboran
@@ -499,7 +503,3 @@ vless://25e0282e-7bb8-4aeb-be15-b5b610f2235a@www.speedtest.net:443?path=/eyJqdW5
 vless://25f3beef-a4b6-40bc-aa74-17a0f89f683c@169.58.143.21:443?path=/&security=tls&encryption=none&insecure=0&host=telegram.us&type=ws&allowInsecure=0&sni=finite-node.rtxconfigz.com#@hopev2ray🤎
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@152.228.162.19:80?path=/vless/&security=none&encryption=none&type=ws#@hopev2ray💙
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@V2ray_confiig
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌱
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🌳
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍒
-vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=/vless/&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#@v2ray313 کانالمون 🍪

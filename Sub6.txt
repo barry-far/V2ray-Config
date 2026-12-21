@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/&security=none&encryption=none&host=varzesh3.com&type=ws#@Begoo_VPN ³⁰⁸
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/&security=none&encryption=none&type=ws#@FarazV2ray
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/&security=none&encryption=none&type=ws#@vmesskhodam
 vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/&type=ws&encryption=none&security=none#@vmesskhodam
@@ -502,4 +503,3 @@ vless://273e9057-8167-4d17-8de3-d44c82037cda@188.114.98.0:2083?path=/&security=t
 vless://2749132b-3eaf-4c64-8795-44596ce73782@185.62.58.37:8443?security=reality&encryption=none&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.bobrui.ca&sid=fa4d4384c8965775#@fastkanfig
 vless://2749132b-3eaf-4c64-8795-44596ce73782@185.62.58.37:8443?security=reality&encryption=none&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.bobrui.ca&sid=fa4d4384c8965775#@Shh_Proxy-New⁷
 vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p11real1.greewebservices.ir:1020?security=reality&encryption=none&pbk=xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=354e34396eaa89ab#@V2raySamanbot
-vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p11real2.greewebservices.ir:1030?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@V2raySamanbot

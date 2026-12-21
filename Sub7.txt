@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p11real2.greewebservices.ir:1030?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@V2raySamanbot
 vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p11real3.greewebservices.ir:1040?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@V2raySamanbot
 vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p1real2.greewebservices.ir:1240?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@V2raySamanbot
 vless://2787fd1b-9ca6-4f42-ad3a-5f67f8969428@p1real4.greewebservices.ir:1260?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@V2raySamanbot
@@ -502,4 +503,3 @@ vless://46cd9dee-dcb2-6c5f-d892-8b033a4db269@multipanel-production-c545.up.railw
 vless://46d00b0a-2b5f-41b2-ab56-3af3e76a4706@pishshot.fusetea.ir:555?mode=auto&path=/&security=reality&encryption=none&pbk=oMYBUwoibSAquSuU9jKyHt2-M4he9p-r0uw2U517jGQ&fp=chrome&spx=/&type=xhttp&sni=www.aparat.com#@vasl_bashim
 vless://4707ef3a-45f1-4b22-a821-1ecacd18e81a@dl1-de2.penguin-easyconnet.ir:8443?encryption=none&security=tls&type=ws&headerType=none&path=/games/fortnite&host=dl1-de.penguin-easyconnet.ir&sni=dl1-de2.penguin-easyconnet.ir&fp=chrome#@VPsave
 vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb1.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb1.shipzo.tech#WallWeb-4735
-vless://47422044-85e3-426b-b6c4-3588cb24a3e5@45.130.125.160:443?path=/ae-bo&security=tls&encryption=none&insecure=0&host=s.blibli.com.cyylr.eu.cc&type=ws&allowInsecure=0&sni=s.blibli.com.cyylr.eu.cc#TEL:Father_vpn

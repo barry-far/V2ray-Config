@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://8aeda8e3-dd32-4071-bcbb-f793e646eb13@soskeynets.panel11.ru:443?security=reality&flow=xtls-rprx-vision&sni=fin1.panel11.ru&fp=chrome&pbk=lQ8pnlOU0kqS77TA7Fftl8nSzktXLzFpOLGqCZEAhjg&sid=aaec521b22bbe6cb#🇫🇮139905 | ⚡️Telegram = t.me/SOSkeyNET
 vless://8afd464f-223d-4672-990b-1c6a2b174563@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#[🇹🇷]t.me/v2ray_configs_pools
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@109.196.102.70:443?mode=auto&path=/api/v2/nl-xhttp/&security=tls&encryption=none&insecure=0&host=ru-nltw1.wemakecode.ru&fp=chrome&type=xhttp&allowInsecure=0&sni=ru-nltw1.wemakecode.ru#@VPsave
 vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=chrome&host=ru-nltw1.wemakecode.ru&mode=auto&path=/api/v2/nl-xhttp/&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#@VPsave
@@ -502,4 +503,3 @@ vless://b087c058-71dc-4645-86ef-1fee5cd9c524@germany.brelux.ir:12435?security=re
 vless://b087c058-71dc-4645-86ef-1fee5cd9c524@nl.vip.brelux.ir:30864?security=reality&encryption=mlkem768x25519plus.native.0rtt.Y_kc_X1Xar8LHSWvyncJMFzMw0nsHtly52F0fFO2uR4&pbk=XpgQfqnjfAa1EWRakPjEnATjtdGqcTMVQpol3rUC_zY&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=dc98acf3942dce02#YFZ 720 @Outline_Vpn
 vless://b087c058-71dc-4645-86ef-1fee5cd9c524@tun.kharej.nl.brelux.ir:8571?security=reality&encryption=mlkem768x25519plus.native.0rtt.OO5vh_pu-BXOQdce4lmtu-_OmdWQ2GsA6a0ifPyr-AA&pbk=FARXIlxEQy_SO79VQnGOlAxrvE_LF7HrUsZcDTrQIEM&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=f19f0bdfa511d787#YFZ 725 @Outline_Vpn
 vless://b08f7f87-fda7-4674-8e40-82fdcc09672a@digitalocean.com:2086?path=/&security=&encryption=none&host=arshia.lezzatArshia.ir&type=httpupgrade#Arshiavpn12
-vless://b08f7f87-fda7-4674-8e40-82fdcc09672a@digitalocean.com:2086?path=/&security=none&encryption=none&host=arshia.lezzatArshia.ir&type=httpupgrade#Arshiavpn12

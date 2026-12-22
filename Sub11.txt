@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://659a9075-d5ab-4fd2-bf34-b37043fae832@108.162.194.135:443?encryption=none&security=tls&sni=nbhhh.mrcool.kdns.fr&insecure=0&allowInsecure=0&type=ws&host=nbhhh.mrcool.kdns.fr&path=/@soskeynets#🇨🇦139769 | ⚡️Telegram = t.me/SOSkeyNET
-vless://659a9075-d5ab-4fd2-bf34-b37043fae832@162.159.13.71:443?encryption=none&security=tls&sni=nbhhh.mrcool.kdns.fr&insecure=0&allowInsecure=0&type=ws&host=nbhhh.mrcool.kdns.fr&path=/@soskeynets#🇨🇦139766 | ⚡️Telegram = t.me/SOSkeyNET
 vless://664f65f4-33b3-43a3-b9e5-68192d1d428e@200.102.183.57:80?encryption=none&security=tls&sni=68r2nrw6avta71yq.cdn.cachefleet.com&fp=chrome&type=grpc&mode=gun&authority=&serviceName=qi8ws15c7jv5q2fa#𝐂𝐡𝐚𝐧𝐧𝐞𝐥: @ISVvpn
 vless://666804a9-d60b-4145-8767-e9e1b0eef266@168.222.43.165:2086?security=none&encryption=none&headerType=none&type=tcp#Tel-@ProxyMtAlpha🍶 1
 vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=szqbx-ru-77dc.my-fade.cloud#@Selinc
@@ -503,3 +501,5 @@ vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@sca37.myfymain.com:8880?mode=gun&se
 vless://8dc7722c-2767-4eea-a28b-2f8daacc07e3@soskeynets.myfymain.com:8880?mode=gun&security=&encryption=none&type=grpc#🌍139786 | ⚡️Telegram = t.me/SOSkeyNET
 vless://8dd4b4f5-3e8c-4f7e-a010-5dfbf33e6bf1@panel.jorvexo.ir:1152?security=reality&encryption=none&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&headerType=&fp=chrome&type=tcp&sni=in.tradingview.com&sid=ead6bdba606219a2#MTMVPN-155
 vless://8df2e661-6f46-471b-9133-7fc13a0daa35@65.109.28.164:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=web.eitaa.com&fp=chrome&pbk=jDoORbrtDrvAlFSo19CJbc99C4ev8SAo1MwczSUt9no&sid=90ec9bba2019&type=tcp&headerType=none#Telegram:@v2rayng3
+vless://8df2e661-6f46-471b-9133-7fc13a0daa35@65.109.28.164:443?security=reality&type=tcp&sni=web.eitaa.com&fp=chrome&flow=xtls-rprx-vision&sid=90ec9bba2019&pbk=jDoORbrtDrvAlFSo19CJbc99C4ev8SAo1MwczSUt9no#Telegram:@v2rayng3
+vless://8e626387-6fc8-4d3c-9877-dc1fbaf2bc68@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&security=tls&encryption=none&insecure=0&host=finalnsdger.global.ssl.fastly.net.&fp=chrome&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com# ما را در تلگرام به آدرس @v2ray_configs_pools دنبال کنید

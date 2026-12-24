@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://c4b5963f-0767-4f89-bcd9-8cc1a980b4a9@fatht.netbazshop.ir:2083?mode=stream-up&path=/&security=tls&encryption=none&extra={"xPaddingBytes":"100-1000","xPaddingObfsMode":true}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=ssl.netbazshop.ir#@EXPRESSVPN_420✅️
 vless://c4edb87e-8544-4fa4-bd1c-b0cda9a34b46@104.18.26.90:443?path=/ws#TELEGRAM--MARAMBASHI--MARAMBASHI?ed=512&security=tls&encryption=none&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","lengths":["0","104","1"],"delays":["0"],"maxSplit":"0"}},{"type":"fragment","settings":{"packets":"1-1","lengths":["114","1"],"delays":["1"],"maxSplit":"11"}}]}&insecure=0&host=a.cwvps.eu.org&type=ws&allowInsecure=0&sni=a.cwvps.eu.org#@daredevill_404
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&security=reality&sid=3cbc3d737fb9c4af&sni=durov.sky-vault.top&type=tcp#@fastkanfig
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#@VPsave
@@ -502,4 +503,3 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.102.10:22223?security=none&e
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.133.114.129:22224?encryption=none&security=none&type=tcp#[🇬🇧]t.me/v2ray_configs_pools
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.171.30.134:22223?encryption=none&security=none&type=tcp#@V2ray_confiig
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.27.76:22223?encryption=none&security=none&type=tcp#@V2ray_confiig
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#🇬🇧249906 | ⚡️Telegram = t.me/v2ray_configs_pools

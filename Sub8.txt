@@ -3,6 +3,9 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://55240d8d-5891-4d84-882d-394e14b51b85@sof.edgeptr.org:443?security=reality&encryption=none&pbk=EtKRG8sxUJsdy-KwUOtYUNJnSn5VMx2sfKvvdpzg2X0&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.lovelive-anime.jp&sid=f0eb800bd980b00b#@WallWeb Veilora 🇧🇬 BG Sofia Reality
+vless://55240d8d-5891-4d84-882d-394e14b51b85@sto.edgeptr.org:443?security=reality&encryption=none&pbk=EtKRG8sxUJsdy-KwUOtYUNJnSn5VMx2sfKvvdpzg2X0&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.lovelive-anime.jp&sid=f0eb800bd980b00b#@WallWeb Veilora 🇸🇪 SE Stockholm Reality
+vless://5565d325-4c89-4854-6002-c1f9f7141149@drink.qirvud.ir:8080?security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&encryption=none&path=&sni=tgju.org&fp=chrome&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&sid=9aedd2b94769&spx=/#🇩🇪  ویژه ایرانسل
 vless://556d2515-b565-4519-9ad0-9ad6f792b6c1@104.18.12.149:8880?path=/api&security=none&encryption=none&host=prossh.octarpmta.ir&type=httpupgrade#Swiss(@proSSH)
 vless://5583f4ac-6a07-4ce4-9a13-5d8c0abbf792@mtn-iTV2RAY.ddns.net:2083?mode=gun&security=tls&encryption=none&type=grpc&serviceName=@iTV2RAY&sni=tm.iTV2RAY.fun#@iTV2RAY+/+MTN
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:443?path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=sinavm2.soft10.ir&fp=chrome&type=ws&allowInsecure=0&sni=sinavm2.soft10.ir#AZARBAYJB1@
@@ -500,6 +503,3 @@ vless://69a74770-7152-4a27-bef0-2615ca16e1b1@nl4.levikogjgfdd.ir:40443?security=
 vless://6a13953a-ddec-431f-8e0e-d184e80a8087@95.135.125.222:443?security=reality&encryption=none&pbk=JHhSFq3bnjrXzmWdjCssqFoOc6Qqov9K14OIoVoTK2Y&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=144e8d0828689308#@V2ray_Alpha🚦 2
 vless://6b1607f1-3a08-4681-8abd-83663a8155e7@185.14.29.29:443?mode=auto&path=/js/libs&security=reality&encryption=none&pbk=bPxKgZHO13GJGKjbHz0BVnsw8UIcOjz2yz8VCgGv5BI&host=static.gcore.pro&fp=chrome&type=xhttp&sni=static.gcore.pro&sid=6fce2d08#@hopev2ray🖤
 vless://6b2724c5-f87b-45d3-b357-39a592fc6f43@89.124.252.147:20446?security=reality&encryption=none&pbk=1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA&fp=chrome&spx=/a5f1581b30402c8&type=grpc&serviceName=vnegrpc&sni=lainaaheti.fi&sid=42e1e8e8fa1f97e9#MTMVPN
-vless://6b3d66dc-3fdd-41f7-f627-483bad6d8efc@for.vpnprosec.shop:443?type=tcp&security=reality&fp=chrome&pbk=mf8TEaDwgCte9cUkEh-HUvsNkbacTgu2F_7Ut1rHw1M&sni=zula.ir&flow=xtls-rprx-vision&sid=67cb2b8d&spx=/#telegram:-VpnProSec TCP
-vless://6b6611f8-dab3-4c06-957e-3a40527ae3e3@nd2.efv.me:443?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=media.60d44c201fc77d48.SessionGateway&allowInsecure=0&sni=nd2.efv.me#@V2rayng_mar_ket
-vless://6ba8077f-0e37-44d8-b6e0-c3b1871fe439@5.202.4.8:5066?security=reality&encryption=none&pbk=LTA0C-rWwGeaNv3oHvYti-zGGhVu4mo_8xyoEM34n3s&headerType=none&fp=chrome&spx=/26a7a1f1620a112&type=tcp&sni=api.receptivity.io&sid=c849e1d5d92374#🇹🇷  TUNNEL Free for @config7x

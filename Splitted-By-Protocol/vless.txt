@@ -3,10 +3,12 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#%F0%9F%9A%A68@oneclickvpnkeys
 vless://5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503@install.bexmal.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=9aedd2b94769#YFZ%201065%20%40Outline_Vpn
-vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=%2Fhag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#%40proxy_kafee%20%F0%9F%91%91%20%F0%9F%87%B3%F0%9F%87%B1%204
 vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?path=%2F%3Fed&security=none&encryption=none&host=202.85.53.7&type=ws#%40flyv2ray
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@154.47.19.26:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=none&fp=random&type=tcp&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5&insecure=0&flow=xtls-rprx-vision#%40proxy_kafee%20%F0%9F%91%91%20%F0%9F%87%A6%F0%9F%87%B9%201
+vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?path=%2Fhag&security=none&encryption=none&host=dqui7e5fwurxg.cloudfront.net&type=ws&sni=aisplay.ais.co.th#%40proxy_kafee%20%F0%9F%91%91%20%F0%9F%87%B3%F0%9F%87%B1%204
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#%F0%9F%9A%A68@oneclickvpnkeys
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&host=%2F%3FTelegram---bored_vpn---bored_vpn---bored_vpn---bored_vpn&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#%40bored_vpn
 vless://--DIGiV2RAY---@185.146.173.59:80?path=/Digiv2ray-&security=none&encryption=none&host=digi--v2raycncfs.RadioTeHran.oRG.&type=ws#MTN
 vless://--DIGiV2RAY---@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#MCI
 vless://-DIGiV2RAY@185.146.173.59:80?path=/Digiv2ray-&security=none&encryption=none&host=digi--v2raycncfs.RadioTeHran.oRG.&type=ws#MTN
